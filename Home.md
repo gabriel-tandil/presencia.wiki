@@ -1,6 +1,7 @@
-Welcome to the presencia wiki!
+# ¡Bienvenido a la wiki de presencia!
 
-Nivel de alerta Verde
-Nivel de alerta Amarillo
-Nivel de alerta Naranja
-Nivel de alerta Rojo
+## Niveles de alerta
+### Nivel de alerta Verde
+### Nivel de alerta Amarillo
+### Nivel de alerta Naranja
+### Nivel de alerta Rojo
